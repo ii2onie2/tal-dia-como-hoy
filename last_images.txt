@@ -1,4 +1,3 @@
-hist_256.jpg
 hist_048.jpg
 hist_ (87).jpg
 Alhambra_courtyard_at_night_illu…_20261109010619_2.jpg
@@ -8,3 +7,4 @@ Fish_arriving_at_fishing_village_20261109010619.jpg
 Spanish_queen_presiding_royal_co…_20261109010619.jpg
 Fresco_painting_of_The_Good_20261109013535.jpg
 hist_182.jpg
+hist_040.jpg
